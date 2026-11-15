@@ -1,0 +1,6 @@
+@E_Commerce_ASP.NET_HostAddress = http://localhost:5284
+
+GET {{E_Commerce_ASP.NET_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
