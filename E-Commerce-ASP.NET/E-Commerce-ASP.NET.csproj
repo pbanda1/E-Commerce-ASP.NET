@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>E_Commerce_ASP.NET</RootNamespace>
+    <UserSecretsId>b2bb6040-2650-4a98-8ba1-04b36c7f5ff5</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
