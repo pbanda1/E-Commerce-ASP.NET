@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace E_Commerce.Domain.Model.Interfaces
 {
-    //generički repo koji proslijedujem kao ovisnost u druge repose 
+    //generički repo koji drugi interfejsi naslijeđuju
     public interface ICrud<T>
     {
         List<T> GetAll();
